@@ -81,7 +81,7 @@
   </tr>
   <tr>
     <td>Activation Aggregation</td>
-    <td colspan="2" align="center">______Function Definition______</td>
+    <td colspan="3" align="center">______Function Definition______</td>
     <td colspan="2" align="center">______Parentheses______</td>
     <td colspan="3" align="center">______Function Parameters______</td>
     <td align="center">Colon</td>
