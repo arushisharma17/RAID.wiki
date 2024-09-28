@@ -86,5 +86,6 @@
     <td align="center">Colon</td>
     <td align="center">Return Statement</td>
     <td colspan="3" align="center">______Expression______</td>
+    <td>N/A</td>
   </tr>
 </table>
