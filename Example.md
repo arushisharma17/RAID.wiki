@@ -80,12 +80,22 @@
     <td>O</td>
   </tr>
   <tr>
-    <td>Activation Aggregation</td>
+    <td>Activation Aggregation 1</td>
     <td colspan="2" align="center">______Function Definition______</td>
     <td colspan="5" align="center">______Function Parameters______</td>
     <td align="center">Colon</td>
     <td align="center">Return Statement</td>
     <td colspan="3" align="center">______Expression______</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>Activation Aggregation 2</td>
+    <td colspan="1" align="center">______Keyword______</td>
+    <td colspan="1" align="center">______Function Name______</td>
+    <td colspan="5" align="center">______Parameters List______</td>
+    <td align="center">Delimiter</td>
+    <td align="center">Control Flow</td>
+    <td colspan="3" align="center">______Operands & Operator______</td>
     <td>N/A</td>
   </tr>
 </table>
