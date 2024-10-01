@@ -137,74 +137,12 @@ This section provides a representation of **Activation Aggregation** along with 
   </tr>
 </table>
 
-### Table 2.2: Activation Aggregation 2 (Example Activation Values and Aggregation)
 
-<table>
-  <tr>
-    <th>Tool</th>
-    <th>Token1</th>
-    <th>Token2</th>
-    <th>Token3</th>
-    <th>Token4</th>
-    <th>Token5</th>
-    <th>Token6</th>
-    <th>Token7</th>
-    <th>Token8</th>
-    <th>Token9</th>
-    <th>Token10</th>
-    <th>Token11</th>
-    <th>Token12</th>
-    <th>Token13</th>
-  </tr>
-  <tr>
-    <td>BIO</td>
-    <td>B-Def</td>
-    <td>I-Def</td>
-    <td>O-Def</td>
-    <td>B-Param</td>
-    <td>O-Param</td>
-    <td>B-Param</td>
-    <td>O-Param</td>
-    <td>O-Def</td>
-    <td>B-Return</td>
-    <td>B-Expr</td>
-    <td>O-Expr</td>
-    <td>B-Expr</td>
-    <td>O</td>
-  </tr>
-  <tr>
-    <td>Activation Values</td>
-    <td>0.12</td>
-    <td>-0.34</td>
-    <td>0.56</td>
-    <td>0.23</td>
-    <td>-0.11</td>
-    <td>0.45</td>
-    <td>0.67</td>
-    <td>0.89</td>
-    <td>-0.22</td>
-    <td>0.33</td>
-    <td>-0.44</td>
-    <td>0.55</td>
-    <td>0.00</td>
-  </tr>
-  <tr>
-    <td>Activation Aggregation 2</td>
-    <td align="center">0.12</td>
-    <td align="center">-0.34</td>
-    <td colspan="5" align="center">0.56, 0.23, -0.11, 0.45, 0.67 (Avg: 0.36)</td>
-    <td align="center">0.89</td>
-    <td align="center">-0.22</td>
-    <td colspan="3" align="center">0.33, -0.44, 0.55 (Avg: 0.15)</td>
-    <td>N/A</td>
-  </tr>
-</table>
 
 ## Summary
 
 - **Table 1**: Provides a token-level breakdown with **Code Tokens**, **Tree-sitter** labels, and **Regex** patterns.
 - **Table 2**: Displays **BIO** labels and **Activation Aggregation** at two levels:
   - **Table 2.1**: Aggregates based on general semantic roles (e.g., Function Definition, Function Parameters).
-  - **Table 2.2**: Aggregates based on a finer categorization (e.g., Keyword, Function Name, Parameters List).
-
+ 
 This approach splits the information for better clarity and understanding, highlighting both the token-level features and the higher-level aggregation analyses.
