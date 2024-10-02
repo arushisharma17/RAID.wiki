@@ -13,6 +13,7 @@
 | **Parent Node Type**       | The type of the parent node to provide context about where the token is used                        | `FunctionDef`, `Assign`, `If`       | Provides context that helps interpret the role and significance of the token in control flow.  |
 | **Data Type**              | Identify the data type for variables and function return types                                        | `int`, `str`                        | Essential for type checking, enforcing constraints, and understanding data manipulation.       |
 | **Type Annotations**       | Extract type hints or annotations associated with parameters and return types                       | `a: int`, `-> int`                 | Enhances readability and helps with static analysis and type inference.                        |
+| **Sibling Node Types**       | The type of the sibling nodes to provide context about where the token is used                        |        | Provides context that helps interpret the role and significance of the token in control flow.  |
 
 ## Phrase-Level Metadata
 
