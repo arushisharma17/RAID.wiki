@@ -197,6 +197,30 @@ This section provides a representation of generated **BIO** labels for Java code
     <td>B-;</td>
     <td>O-}</td>
   </tr>
+  <tr>
+    <td>Activation Values</td>
+    <td>-0.0222</td>
+    <td>-0.0225</td>
+    <td>-0.017</td>
+    <td>-0.0239</td>
+    <td>-0.0237</td>
+    <td>-0.0251</td>
+    <td>-0.0162</td>
+    <td>-0.0121</td>
+    <td>-0.018</td>
+    <td>-0.0143</td>
+    <td>-0.0121</td>
+    <td>-0.01</td>
+    <td>-0.0142</td>
+    <td>-0.0138</td>
+    <td>-0.0152</td>
+    <td>-0.0129</td>
+    <td>-0.0176</td>
+    <td>-0.0134</td>
+    <td>-0.0144</td>
+    <td>-0.0161</td>
+    <td>-0.0222</td>
+  </tr>
 </table>
 
 
