@@ -140,7 +140,7 @@ This section provides a representation of **Activation Aggregation** along with 
 
 ## Table 3: Java BIO Labels
 
-This section provides a representation of generated **BIO** labels for Java code, using the tree-sitter library.
+This section provides a representation of generated **BIO** labels and (scalar) activation values for Java code tokens, using the Tree-sitter library.
 
 <table>
   <tr>
