@@ -138,6 +138,67 @@ This section provides a representation of **Activation Aggregation** along with 
 </table>
 
 
+## Table 3: Java BIO Labels
+
+This section provides a representation of generated **BIO** labels for Java code, using the tree-sitter library.
+
+<table>
+  <tr>
+    <th>Tool</th>
+    <th>Token1</th>
+    <th>Token2</th>
+    <th>Token3</th>
+    <th>Token4</th>
+    <th>Token5</th>
+    <th>Token6</th>
+    <th>Token7</th>
+    <th>Token8</th>
+    <th>Token9</th>
+    <th>Token10</th>
+    <th>Token11</th>
+    <th>Token12</th>
+    <th>Token13</th>
+    <th>Token14</th>
+    <th>Token15</th>
+  </tr>
+  <tr>
+    <td>Code Tokens</td>
+    <td>public</td>
+    <td>int</td>
+    <td>addNumbers</td>
+    <td>(</td>
+    <td>a</td>
+    <td>,</td>
+    <td>b</td>
+    <td>)</td>
+    <td>{</td>
+    <td>return</td>
+    <td>a</td>
+    <td>+</td>
+    <td>b</td>
+    <td>;</td>
+    <td>}</td>
+  </tr>
+  <tr>
+    <td>BIO</td>
+    <td>B-public</td>
+    <td>O-int</td>
+    <td>B-identifier</td>
+    <td>O-(</td>
+    <td>B-identifier</td>
+    <td>O-,</td>
+    <td>B-identifier</td>
+    <td>O-)</td>
+    <td>O-{</td>
+    <td>B-return</td>
+    <td>B-identifier</td>
+    <td>O-+</td>
+    <td>B-identifier</td>
+    <td>B-;</td>
+    <td>O-}</td>
+  </tr>
+</table>
+
 
 ## Summary
 
